@@ -49,6 +49,8 @@
     - [Fetch](software_api/mouse_proxy_api/fetch.md)
     - [Modify](software_api/mouse_proxy_api/modify.md)
     - [Stop](software_api/mouse_proxy_api/stop.md)
+  - [Ferrum API](software_api/ferrum_api.md)
+    - [Version](software_api/ferrum_api/version.md)
   - [KMBox Net Style API](software_api/kmbox_net_style_api.md)
   - [DHZBox Style API](software_api/dhzbox_style_api.md)
   - [API Tweaks](software_api/api_tweaks.md)

@@ -28,6 +28,7 @@
         - [Move](software_api/km_api/mouse/axes/move.md)
         - [Scroll](software_api/km_api/mouse/axes/scroll.md)
         - [Lock](software_api/km_api/mouse/axes/lock.md)
+        - [Scale](software_api/km_api/mouse/axes/scale.md)
         - [Catch](software_api/km_api/mouse/axes/catch_xy.md)
         - [Axis State Change Callback](software_api/km_api/mouse/axes/axis_state_change_callback.md)
     - [Keyboard](software_api/km_api/keyboard.md)

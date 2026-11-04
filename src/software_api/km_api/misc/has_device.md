@@ -12,7 +12,9 @@ A connected device's type is selected automatically from the input found on it, 
 app. For example, a controller is designated as a Controller. Only types the device has input for can be chosen.
 
 These commands only show how a device is designated. A device must also have sent its input at least once before software
-input can be sent to it, which the app's Detected Input field shows.
+input can be sent to it, which the app's Detected Input field shows, unless the
+[Allow Input Before First Device Report](../../api_tweaks.md#allow-input-before-first-device-report) API Tweak is enabled.
+Software input sent before then is discarded.
 
 ## Examples
 

@@ -1,10 +1,10 @@
 # API Tweaks
 
 The Ferrum App has some settings, known as API Tweaks, that let the user change how Ferrum responds to software
-commands. They are controlled by the user, not by software, but developers should be aware of them, as they can change
-the result of commands.
+commands. Developers should be aware of them, as they can change the result of commands.
 
-In the future, these may able to be controlled via software APIs.
+Software can also read and change them, using the [API Tweaks commands](./ferrum_api/api_tweaks.md), unless the user
+has enabled "Lock Settings from Software" in the app.
 
 ## Move Multiplier
 

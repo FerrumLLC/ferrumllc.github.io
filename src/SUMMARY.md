@@ -53,6 +53,8 @@
   - [Ferrum API](software_api/ferrum_api.md)
     - [Version](software_api/ferrum_api/version.md)
     - [Hardware Output](software_api/ferrum_api/output.md)
+    - [API Tweaks](software_api/ferrum_api/api_tweaks.md)
+    - [Device Serials](software_api/ferrum_api/serials.md)
   - [KMBox Net Style API](software_api/kmbox_net_style_api.md)
   - [DHZBox Style API](software_api/dhzbox_style_api.md)
   - [API Tweaks](software_api/api_tweaks.md)

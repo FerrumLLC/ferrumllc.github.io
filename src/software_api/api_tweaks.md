@@ -17,13 +17,13 @@ multiplier of `0.5`, sending `km.move(1, 0)` twice results in one movement of `0
 
 Any movement that becomes `(0, 0)` after multiplication is not sent. A multiplier of `1` leaves movement unchanged.
 
-## Mouse Interpolation
+## Mouse Output Humanization
 
-Software mouse movement is usually sent far less often than a gaming mouse reports its position. When Mouse Interpolation
-is enabled, each movement sent via `km.move` or an equivalent command is spread across the mouse's own polling rate,
-rather than all being sent in one frame. It is enabled by default.
+When Mouse Output Humanization is enabled, software mouse movement sent via `km.move` or an equivalent command is
+rendered using the ABCurves Renderer model, with added pre-processing, so that the output matches the structure of the
+user's own input, rather than all being sent in one frame. It is enabled by default.
 
-This smooths out the movement, but it means a movement isn't finished the moment it's sent.
+This means a movement isn't finished the moment it's sent, and it may add 5~10ms of input latency.
 
 ## Allow Input Before First Device Report
 

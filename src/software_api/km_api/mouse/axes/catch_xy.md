@@ -37,6 +37,6 @@ km.catch_xy(10, true)    # 10ms, include software input
 Output:
 ```python
 km.catch_xy(10, true)
-(-3, 10)           # The mouse moved 3 left, and 10 up in the last 10ms.
+(-3, 10)           # The mouse moved 3 left, and 10 down in the last 10ms.
 >>>
 ```

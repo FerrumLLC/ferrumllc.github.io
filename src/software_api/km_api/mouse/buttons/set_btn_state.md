@@ -8,7 +8,7 @@ can be used for all buttons.
 By replacing `state` with either `1` for pressed, or `0` for releasing a press, the command can be used to force a
 button down, or release the force press.
 
-Releases last for a uniformly random time period between 125ms and 175ms. After this time period, the button returns to
+Releases last for a uniformly random time period between 40ms and 75ms. After this time period, the button returns to
 the physical state.
 
 Presses are indefinite, meaning until the user engages the [Hardware Override](../../../../hardware_override.md), or a

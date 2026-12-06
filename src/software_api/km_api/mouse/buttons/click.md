@@ -4,17 +4,14 @@ The `km.click([button])` command is used to make the mouse press and release a b
 
 By replacing `button` with the number representing a button as shown below, this command can be used for all buttons.
 
-Currently this command presses, delays, releases, delays, and then returns to the hardware state.
-
-There is a delay for how long the press and release are held for. The press and release durations are uniformly random
-values between 75ms and 125ms, and 125ms and 175ms respectively. For fine control over the duration of the delays, I
-strongly recommend developers use the commands defined in [Set Button State](./set_btn_state.md).
+The button is pressed for a uniformly random time between 75ms and 125ms, and then returns to its physical state. For
+fine control over the press duration, or to force a release afterwards, use the commands defined in
+[Set Button State](./set_btn_state.md).
 
 Clicks can be overridden by the user via the [Hardware Override](../../../../hardware_override.md).
 
-If the button is physically pressed when the click starts, it will be force released after the press delay, and then
-the release will be removed after the release delay, putting it back in the hardware state (pressed if it's still
-physically pressed, or released if the user released the button at some point).
+If the user is physically holding the button when the click ends, it stays pressed, as it returns to its physical
+state.
 
 <center><b>Buttons</b></center>
 

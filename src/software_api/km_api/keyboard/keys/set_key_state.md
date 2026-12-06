@@ -9,7 +9,7 @@ As their names suggest, `down` makes the key become pressed, while `up` makes it
 reasons, these names are slightly confusing, and so be careful to not mistake `down` for the `km.press` command, as
 `km.press` actually performs a click.
 
-Releases last for a uniformly random time period between 125ms and 175ms. After this time period, the button returns to
+Releases last for a uniformly random time period between 40ms and 75ms. After this time period, the button returns to
 the physical state.
 
 Presses are indefinite, meaning until the user engages the [Hardware Override](../../../../hardware_override.md), or a

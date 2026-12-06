@@ -72,7 +72,6 @@
       - [Button State Change Callback](legacy_api/mouse/buttons/btn_state_change_callback.md)
     - [Axes](legacy_api/mouse/axes.md)
       - [Move](legacy_api/mouse/axes/move.md)
-      - [Scroll](legacy_api/mouse/axes/scroll.md)
       - [Lock](legacy_api/mouse/axes/lock.md)
 
 - [Credits and Contact](credits_and_contact.md)

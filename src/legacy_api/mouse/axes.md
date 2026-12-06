@@ -12,5 +12,3 @@ There are 2 main axes used by the Legacy API.
 | ---- | --------------- |
 | x    | left and right  |
 | y    | up and down     |
-
-There is a third axis used separately for the scroll wheel.
